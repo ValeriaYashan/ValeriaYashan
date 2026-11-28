@@ -137,7 +137,21 @@ Con esos datos la planilla calcula SV, SPI, CV y CPI, las cuatro variantes de EA
 
 [Descargar la planilla de valor ganado (Excel)](/descargas/plantilla-valor-ganado-proveedor-atrasado.xlsx)
 
-Tiene siete hojas: una Guía con el paso a paso, el significado de cada color, el glosario de indicadores con los valores del caso y la explicación de cada camino, y seis hojas de cálculo: EDT del caso, Datos e indicadores, EAC y TCPI, Caminos, Gantt de los caminos y Gantt gráficos. Las dos últimas dibujan el cronograma de cada decisión, una con celdas coloreadas y otra con gráficos de barras, y permiten modificar el atraso del proveedor, la compresión y la ejecución en paralelo. Las hojas de cálculo incluyen además notas sobre cuándo usar cada variante del EAC, cómo leer cada TCPI y qué implica cada camino. Se editan las celdas azules con fondo amarillo: en la EDT, la fecha de corte, el mes de entrega y el presupuesto de cada entregable, el % planificado de los de avance continuo, el avance real y el costo real; en la hoja de datos, el ETC reestimado. Si se cambia la fecha de corte, el % planificado de los entregables de avance continuo debe actualizarse a mano, porque no se recalcula solo. Los entregables tipo hito ganan su valor completo solo al entregarse. Para usarla con un proyecto real, el EV tiene que salir del cronograma y el AC de la contabilidad de costos.
+La planilla tiene siete hojas:
+
+- Guía: el paso a paso, el significado de cada color, el glosario de indicadores con los valores del caso y la explicación de cada camino.
+- EDT del caso: los entregables con su valor económico, de donde salen el PV, el EV y el AC.
+- Datos e indicadores: BAC, PV, EV, AC, el ETC reestimado y los indicadores SV, SPI, CV y CPI.
+- EAC y TCPI: las cuatro variantes del EAC y el TCPI para cada objetivo, con notas sobre cuándo usar cada variante y cómo leer cada TCPI.
+- Caminos: la comparativa de las cuatro decisiones, con el gráfico del EAC y lo que implica cada camino.
+- Gantt de los caminos: el cronograma de cada decisión, dibujado con celdas coloreadas.
+- Gantt gráficos: el mismo cronograma con gráficos de barras.
+
+En las dos hojas de Gantt se pueden modificar el atraso del proveedor, la compresión y la ejecución en paralelo, y los diagramas se redibujan solos.
+
+Se editan las celdas azules con fondo amarillo. En la EDT: la fecha de corte, el mes de entrega y el presupuesto de cada entregable, el % planificado de los de avance continuo, el avance real y el costo real. En la hoja de datos: el ETC reestimado. Si se cambia la fecha de corte, el % planificado de los entregables de avance continuo debe actualizarse a mano, porque no se recalcula solo. Los entregables tipo hito ganan su valor completo solo al entregarse.
+
+Para usarla con un proyecto real, el EV tiene que salir del cronograma y el AC de la contabilidad de costos.
 
 Si el seguimiento ya se hace con tableros, el mismo cálculo puede vivir en un reporte automatizado: es lo que se trabaja en [control de proyectos con Power BI](/servicios/control-de-proyectos-power-bi/), y hay más recursos en la sección de [herramientas](/herramientas/).
 
