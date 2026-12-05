@@ -72,13 +72,13 @@ Con las duraciones más probables, la ruta crítica determinista es A, B, C, E, 
 | P90 | 430 días |
 | Reserva de cronograma al P80 | 58 días (418 menos 360) |
 
-![Histograma de la simulación con percentiles y tornado de sensibilidad](/images/blog/monte-carlo-ruta-critica.png)
+![Histograma de la simulación de Monte Carlo con el plan de 360 días y los percentiles P50, P80 y P90](/images/blog/monte-carlo-ruta-critica-horizontal.png)
 
-*Histograma de la duración total, con el plan determinista y los percentiles P50, P80 y P90, y diagrama de tornado con el índice de criticidad (IC) de cada actividad.*
+*Histograma de la duración total en 20.000 iteraciones, con el plan determinista (360 días) y los percentiles P50, P80 y P90. El tornado con el índice de criticidad (IC) de cada actividad se detalla más abajo.*
 
 ### Cómo leer el histograma
 
-La línea roja marca el plan determinista de 360 días. Queda en el extremo izquierdo de la distribución: solo en el 10 % de las iteraciones el proyecto termina en ese plazo o antes. Dos factores producen ese resultado. Los rangos son asimétricos, con colas pesimistas más largas que las optimistas, de modo que la media de cada actividad queda por encima de su valor más probable. Y la convergencia en E y en G suma el sesgo descrito antes.
+La línea naranja marca el plan determinista de 360 días. Queda en el extremo izquierdo de la distribución: solo en el 10 % de las iteraciones el proyecto termina en ese plazo o antes. Dos factores producen ese resultado. Los rangos son asimétricos, con colas pesimistas más largas que las optimistas, de modo que la media de cada actividad queda por encima de su valor más probable. Y la convergencia en E y en G suma el sesgo descrito antes.
 
 Las líneas punteadas son los percentiles. Comprometer el P50 equivale a aceptar una probabilidad de incumplimiento del 50 %. El P80 y el P90 elevan la confianza a 80 % y 90 %, a cambio de fechas más largas. La distancia entre el plan determinista y el percentil elegido es la reserva de cronograma.
 
