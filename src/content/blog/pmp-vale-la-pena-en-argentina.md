@@ -4,7 +4,7 @@ description: "Análisis real del valor del PMP en el mercado laboral argentino: 
 pubDate: "2026-07-07"
 category: "Project Management"
 tags: ["PMP", "Certificación", "Argentina", "Carrera Profesional"]
-image: "/images/blog/pmp-vale-la-pena-en-argentina.jpg"
+image: "/images/blog/pmp-vale-la-pena-en-argentina.png"
 ---
 
 La pregunta llega seguido: ¿vale la pena hacer el PMP en Argentina con la situación económica actual?

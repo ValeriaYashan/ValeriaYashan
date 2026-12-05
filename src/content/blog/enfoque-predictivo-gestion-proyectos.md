@@ -5,7 +5,7 @@ pubDate: "2026-07-04"
 category: "Project Management"
 tags: ["Project Management", "Certificación PMP", "PMBOK", "Metodologías"]
 cta: "servicio-consultoria-pm"
-image: "/images/blog/enfoque-predictivo-gestion-proyectos.jpg"
+image: "/images/blog/enfoque-predictivo-gestion-proyectos.png"
 ---
 
 El enfoque predictivo es el modelo tradicional de gestión de proyectos. Define el alcance, el cronograma y el presupuesto al inicio del proyecto y trabaja para cumplirlos. También se lo conoce como enfoque en cascada o *waterfall*.

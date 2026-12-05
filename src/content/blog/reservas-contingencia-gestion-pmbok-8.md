@@ -2,7 +2,7 @@
 title: "Reserva de contingencia vs. de gestión: ejemplo PMBOK® 8"
 description: "Diferencia entre reserva de contingencia y de gestión en PMBOK® 8: qué cubre cada una, si van dentro del presupuesto, un ejemplo con números y el Acta."
 pubDate: "2026-10-04"
-image: "/images/blog/reservas-contingencia-gestion-pmbok-8.jpg"
+image: "/images/blog/reservas-contingencia-gestion-pmbok-8.png"
 category: "Project Management"
 tags: ["PMBOK", "Reservas", "Presupuesto", "Project Charter", "Costos"]
 cta: "servicio-consultoria-pm"

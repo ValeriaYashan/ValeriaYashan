@@ -5,7 +5,7 @@ pubDate: "2026-07-15"
 category: "Project Management"
 tags: ["ISO 21500", "gestión de proyectos", "estándares", "PMBOK", "Project Management"]
 cta: "servicio-consultoria-pm"
-image: "/images/blog/iso-21500-gestion-de-proyectos.jpg"
+image: "/images/blog/iso-21500-gestion-de-proyectos.png"
 ---
 
 Si trabajás en gestión de proyectos, probablemente ya escuchaste hablar de la ISO 21500. Es un estándar internacional que define buenas prácticas para dirigir proyectos, y que hoy es referencia en organizaciones de todo el mundo.
