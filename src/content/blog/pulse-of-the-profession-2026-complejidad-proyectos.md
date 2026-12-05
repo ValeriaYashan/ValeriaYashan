@@ -1,7 +1,8 @@
 ---
 title: "Por qué 1 de cada 3 proyectos complejos fracasa"
 description: "El Pulse of the Profession 2026 del PMI explica por qué la complejidad hunde proyectos, qué separa a los equipos que la navegan bien y qué prácticas ayudan."
-pubDate: "2026-08-06"
+pubDate: "2026-08-06"
+image: "/images/blog/pulse-of-the-profession-2026-complejidad-proyectos.jpg"
 category: "Project Management"
 tags: ["Complejidad", "PMI", "Frameworks", "Liderazgo de Proyectos"]
 ---

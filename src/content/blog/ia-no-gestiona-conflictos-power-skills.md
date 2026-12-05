@@ -1,7 +1,8 @@
 ---
 title: "Por qué la IA no gestiona conflictos en un equipo"
 description: "Un experimento del IIL con 21 estudiantes de MBA midió, tarea por tarea, dónde rinde la IA en un proyecto y qué sigue siendo humano, como los conflictos."
-pubDate: "2026-09-22"
+pubDate: "2026-09-22"
+image: "/images/blog/ia-no-gestiona-conflictos-power-skills.jpg"
 category: "IA"
 tags: ["Project Management", "IA aplicada", "Liderazgo"]
 slug: "ia-no-gestiona-conflictos-power-skills"

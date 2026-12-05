@@ -1,7 +1,8 @@
 ---
 title: "Riesgo en la ruta crítica: guía con Monte Carlo y PMBOK 8"
 description: "Cómo tratar el riesgo en actividades críticas según PMBOK 8: holgura, rutas casi críticas, compresión y simulación de Monte Carlo con un caso resuelto."
-pubDate: "2026-12-05"
+pubDate: "2026-12-05"
+image: "/images/blog/riesgo-ruta-critica-monte-carlo-pmbok-8.jpg"
 category: "Project Management"
 tags: ["PMBOK 8", "ruta crítica", "Monte Carlo", "riesgos", "gestión del cronograma"]
 cta: "servicio-consultoria-pm"

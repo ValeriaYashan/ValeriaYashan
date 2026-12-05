@@ -1,7 +1,8 @@
 ---
 title: "Entrevistas laborales para project managers: guía 2026"
 description: "Cómo prepararte para una entrevista de project manager en 2026: qué preguntan, cómo contestar con historias reales y qué errores evitar. Con ejemplos útiles."
-pubDate: "2026-10-17"
+pubDate: "2026-10-17"
+image: "/images/blog/entrevistas-laborales-project-manager.jpg"
 category: "Project Management"
 tags: ["Project Management", "Entrevistas", "Carrera", "Empleo", "IA"]
 ---
