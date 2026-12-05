@@ -2,7 +2,7 @@
 title: "Proveedor atrasado y EVM: cómo replanificar (PMBOK 8)"
 description: "Un proveedor entrega 6 semanas tarde. Cómo medir, pronosticar y replanificar con valor ganado según el PMBOK 8, con cálculos completos para cada decisión."
 pubDate: "2026-11-28"
-image: "/images/blog/proveedor-atrasado-valor-ganado-pmbok-8.jpg"
+image: "/images/blog/proveedor-atrasado-valor-ganado-pmbok-8.png"
 category: "Project Management"
 tags: ["valor ganado", "EVM", "PMBOK 8", "control de costos", "gestión del cronograma"]
 ---

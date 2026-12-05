@@ -4,7 +4,7 @@ description: "Qué es Jira, para qué tipo de proyectos funciona bien, cómo est
 pubDate: "2026-07-07"
 category: "Herramientas"
 tags: ["Jira", "Herramientas", "Project Management", "Agile"]
-image: "/images/blog/jira-para-gestion-de-proyectos.jpg"
+image: "/images/blog/jira-para-gestion-de-proyectos.png"
 ---
 
 Jira es la herramienta de gestión de proyectos más usada en equipos de desarrollo de software. También es una de las más mal configuradas.

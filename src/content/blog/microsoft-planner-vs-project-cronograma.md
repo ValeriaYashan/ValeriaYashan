@@ -2,7 +2,7 @@
 title: "Microsoft Planner vs. Project: cuándo falla cada uno"
 description: "Planner y Project no resuelven lo mismo. Te muestro, con el PMBOK 8 y un caso real, cuándo cada herramienta cumple y cuándo falla en tu cronograma de proyecto."
 pubDate: "2026-08-11"
-image: "/images/blog/microsoft-planner-vs-project-cronograma.jpg"
+image: "/images/blog/microsoft-planner-vs-project-cronograma.png"
 category: "Herramientas"
 tags: ["Microsoft Project", "Planner", "PMBOK", "Cronograma"]
 ---

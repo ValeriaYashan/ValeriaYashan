@@ -5,7 +5,7 @@ pubDate: "2026-07-19"
 category: "Project Management"
 tags: ["PMI", "M.O.R.E.", "gestión de proyectos", "PMP", "liderazgo", "valor"]
 cta: "newsletter"
-image: "/images/blog/more-pmi-futuro-gestion-proyectos.jpg"
+image: "/images/blog/more-pmi-futuro-gestion-proyectos.png"
 ---
 
 El PMI acaba de redefinir lo que significa ser un buen project manager. Y no, no es sobre entregar en tiempo y presupuesto.

@@ -2,7 +2,7 @@
 title: "Dashboard de KPIs en Excel: cómo armarlo y plantilla demo"
 description: "Cómo armar un dashboard de KPIs en Excel paso a paso: metas, semáforo, filtros y fórmulas. Bajá el demo sin macros, con datos de ejemplo y fórmulas a la vista."
 pubDate: "2026-07-29"
-image: "/images/blog/dashboard-de-kpis-en-excel.jpg"
+image: "/images/blog/dashboard-de-kpis-en-excel.png"
 category: "Herramientas"
 tags: ["Excel", "Indicadores", "Dashboards", "Procesos"]
 cta: "servicio-power-bi"
